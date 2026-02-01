@@ -1,0 +1,200 @@
+
+body{
+
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align:center;
+}
+
+form{
+    background-color: #f4f4f4;
+    padding: 20px;
+    width: 300px;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+input, button {
+    width: 90%;
+    padding: 8px;
+    margin: 5px, 0;
+}
+
+button{
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #218838;
+}
+
+#carrito{
+    background-color: white;
+    width: 400ps;
+    margin: auto;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+.btnEliminar {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+#vaciarCarrito {
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  justify-items: center;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  max-width: 280px;
+  margin: auto;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.precio {
+  font-weight: bold;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.btnAgregar {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  width: 40px;
+  height: 40px;
+
+  background-color: black;
+  color: white;
+  border: none;
+
+  border-radius: 50%;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 18px;
+  padding: 0;
+
+  opacity: 0.85;
+}
+
+.btnAgregar:hover {
+  background-color: #28a745;
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+
+.btnAgregar:hover {
+  background-color: #28a745;
+}
+
+.carrito-header {
+  font-size: 18px;
+  margin: 10px;
+  font-weight: bold;
+}
+
+#contador {
+  background-color: red;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+
+.hero {
+  height: 320px;
+  background: 
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("img/fitness-bg.jpg") center/cover no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+
+.bloque {
+  background-color: 
+  rgb(85, 83, 139);
+  margin: 50px auto;
+  padding: 40px;
+  max-width: 1400px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+
+.bloque h2 {
+  background-color: #fbfbfb;
+  margin: 50px auto;
+  padding: 40px;
+  max-width: 1400px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.header {
+  background-color: #222;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+
+
+
+
+
+
